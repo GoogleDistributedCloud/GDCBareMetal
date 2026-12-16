@@ -1,7 +1,7 @@
 id,hostname,role,manufacturer,type,cpu,cpu-family,cpu-mhz,cpu-vcores,cpu-p,cpu-e,cpu-ht,cpu-ram,cluster,mgmt_ip,data_ip,mgmt_mac,data_mac,switch_mgmt,port_mgmt,switch_data,port_data,notes,gpu0_proc_id,gpu0_model,gpu0_vram,gpu0_sm,gpu0_cores,gpu0_watts,gpu0_nvlink,gpu1_proc_id,gpu1_model,gpu1_vram,gpu1_sm,gpu1_cores,gpu1_watts,gpu1_nvlink,hd0,hd1,hd2,hd3,hd4,hd5,ip0
-01,dell-cp-01,control-plane,Dell,,i5-13500T,,,20,6,8,1,16,ocp1,10.4.0.20,,AA:BB:CC:00:01:01,AA:BB:CC:00:01:11,leaf-rack1-a,1,leaf-rack1-a,5,etcd+k8s,,,,,,,,,,,,,,,0,0,0,0,0,0,
-02,dell-cp-02,control-plane,Dell,,15-13500T,,,20,6,8,1,16,ocp1,10.4.0.19,,AA:BB:CC:00:02:01,AA:BB:CC:00:02:11,leaf-rack1-a,2,leaf-rack1-a,6,etcd+k8s,,,,,,,,,,,,,,,0,0,0,0,0,0,
-03,dell-cp-03,control-plane,Dell,,i5-13500T,,,20,6,8,1,16,ocp1,10.4.0.22,,AA:BB:CC:00:03:01,AA:BB:CC:00:03:11,leaf-rack1-a,3,leaf-rack1-a,7,etcd+k8s,,,,,,,,,,,,,,,0,0,0,0,0,0,
+01,dell-cp-01,control-plane,Dell,,i5-13500T,,,20,6,8,1,24,ocp1,10.4.0.20,,AA:BB:CC:00:01:01,AA:BB:CC:00:01:11,leaf-rack1-a,1,leaf-rack1-a,5,etcd+k8s,,,,,,,,,,,,,,,0,0,0,0,0,0,
+02,dell-cp-02,control-plane,Dell,,15-13500T,,,20,6,8,1,24,ocp1,10.4.0.19,,AA:BB:CC:00:02:01,AA:BB:CC:00:02:11,leaf-rack1-a,2,leaf-rack1-a,6,etcd+k8s,,,,,,,,,,,,,,,0,0,0,0,0,0,
+03,dell-cp-03,control-plane,Dell,,i5-13500T,,,20,6,8,1,24,ocp1,10.4.0.22,,AA:BB:CC:00:03:01,AA:BB:CC:00:03:11,leaf-rack1-a,3,leaf-rack1-a,7,etcd+k8s,,,,,,,,,,,,,,,0,0,0,0,0,0,
 04,dell-cp-04,control-plane,Dell,,i5-13500T,,,20,6,8,1,16,alpha,10.4.0.16,,AA:BB:CC:00:03:01,AA:BB:CC:00:03:11,leaf-rack1-a,0,leaf-rack1-a,1,etcd+k8s,,,,,,,,,,,,,,,0,0,0,0,0,0,
 05,dell-cp-05,control-plane,Dell,,i5-13500T,,,20,6,8,1,16,alpha,10.4.0.23,,AA:BB:CC:00:03:01,AA:BB:CC:00:03:11,leaf-rack1-a,0,leaf-rack1-a,2,etcd+k8s,,,,,,,,,,,,,,,0,0,0,0,0,0,
 06,dell-cp-06,control-plane,Dell,,i5-13500T,,,20,6,8,1,16,alpha,10.4.0.17,,AA:BB:CC:00:03:01,AA:BB:CC:00:03:11,leaf-rack1-a,0,leaf-rack1-a,3,etcd+k8s,,,,,,,,,,,,,,,0,0,0,0,0,0,
