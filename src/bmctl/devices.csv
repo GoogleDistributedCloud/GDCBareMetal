@@ -5,7 +5,7 @@ id,hostname,role,manufacturer,type,cpu,cpu-family,cpu-mhz,cpu-vcores,cpu-p,cpu-e
 04,dell-cp-04,control-plane,Dell,Optiplex 7010,i5-13500T,,,20,6,8,1,24,,10.4.0.16,,,,leaf-rack1-a,0,leaf-rack1-a,1,etcd+k8s,,,,,,,,,,,,,,,0,0,0,0,0,0,
 05,dell-cp-05,control-plane,Dell,Optiplex 7010,i5-13500T,,,20,6,8,1,24,ocp-lenovo3,10.4.0.23,,20-88-10-7a-ab-42,,leaf-rack1-a,0,leaf-rack1-a,2,etcd+k8s,,,,,,,,,,,,,,,0,0,0,0,0,0,
 06,dell-cp-06,control-plane,Dell,Optiplex 7010,i5-13500T,,,20,6,8,1,16,,10.4.0.17,,,,leaf-rack1-a,0,leaf-rack1-a,3,etcd+k8s,,,,,,,,,,,,,,,0,0,0,0,0,0,
-07,dell-cp-07,control-plane,Dell,Optiplex 7010,i5-13500T,,,20,6,8,1,16,ocp-lenovo3,10.4.0.15,,,,leaf-rack1-a,0,leaf-rack1-a,4,etcd+k8s,,,,,,,,,,,,,,,0,0,0,0,0,0,
+07,dell-cp-07,control-plane,Dell,Optiplex 7010,i5-13500T,,,20,6,8,1,16,ocp-lenovo3,10.4.0.15,,20-88-10-da-1c-01,,leaf-rack1-a,0,leaf-rack1-a,4,etcd+k8s,,,,,,,,,,,,,,,0,0,0,0,0,0,
 20,lenovo-w-01,worker,Lenovo,M90q-gen6,Ultra7-265T,,,20,6,8,1,64,alpha,,,,,leaf-rack1-a,4,leaf-rack1-a,8,non-GPU,,,,,,,,,,,,,,,0,0,0,0,0,0,
 21,lenovo-w-02,worker,Lenovo,M90q-gen6,Ultra7-265,,,20,6,8,,32,ocp-lenovo3,10.4.0.27,,00-e0-4c-a2-5c-bb,,leaf-rack1-a,4,leaf-rack1-a,8,non-GPU,,,,,,,,,,,,,,,1,0.25,0.25,,,,
 30,13900a,gpu-worker,Obrienlabs,Asus Z790 Hero,13900k,,,,,,,128,alpha,10.3.0.106,10.1.0.203,AA:BB:CC:00:06:01,AA:BB:CC:00:06:11,leaf-rack2-a,0,leaf-rack2-a,7,RTX-A400,GA107,RTX-A400,4,,768,50,0,GA107,RTX-A400,4,,768,50,,2,2,2,0,0,0,
