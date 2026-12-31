@@ -650,7 +650,10 @@ For smaller rack depths such as 24 inches - the supplied lenovo specific extenda
 
 SR250 V3 noise levels - https://youtu.be/E6iNi3QMMcE
 
-### Dell Poweredge R260 Rack Servers as GDC Simulators
+### Dell PowerEdge R640 Rack Servers as GDC Simulators
+with iDRAC 9 - https://www.dell.com/support/manuals/en-us/poweredge-r640/per640_ism_pub/right-control-panel-view?guid=guid-f4e157d9-f6b9-43fa-8150-8b236fad2a20&lang=en-us
+
+### Dell PowerEdge R260 Rack Servers as GDC Simulators
 - https://www.dell.com/en-ca/shop/servers-storage-and-networking/poweredge-r260/spd/poweredge-r260/pe_r260_tm_vi_vp_sb
 - https://www.delltechnologies.com/assetlink/doc/en-us/poweredge-rack-quick-reference-guide-en-dl1lsje-original.pdf
 - https://gfx3.senetic.com/akeneo-catalog/a/9/b/d/a9bd7dee0928db53fc2f97c515fbf67a89ab8345_1763587_C26KK_icecat_multimedia_manual_pdf_1_en_GB.pdf
