@@ -1,5 +1,9 @@
 ## 20260720 bmctl for Google Distributed Cloud - Software Only - bare metal - RKE on-prem cluster
 
+https://github.com/GoogleDistributedCloud/GDCBareMetal/blob/main/src/bmctl/devices.csv
+<img width="575" height="553" alt="Screenshot 2027-01-01 at 01 00 37" src="https://github.com/user-attachments/assets/2f10d870-6589-45e3-b91c-2c3c3772a9ad" />
+
+
 ### Server config prerequisites 
 ### Password less ssh access
 transfer keys to remote system
